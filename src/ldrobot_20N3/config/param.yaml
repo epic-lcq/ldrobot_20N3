@@ -1,0 +1,8 @@
+/**:
+  ros__parameters:
+    # 可选：auto / ssl20_n3 / ssl20_n
+    lidar_model: "ssl20_n3"
+    line_laser_frame_id: "line_drive_frame"
+    line_laser_port_name: "/dev/ttyCH9344USB2"
+    line_laser_length_min: 0.01
+    line_laser_length_max: 1.023
